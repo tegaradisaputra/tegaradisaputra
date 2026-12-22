@@ -49,7 +49,6 @@ Currently, I am focused on learning best practices, improving code quality, and 
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=tegaradisaputra&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/tegaradisaputra/tegaradisaputra/trophy-output/trophy.svg" height="150" alt="trophy graph"  />
 </div>
 
 ###
